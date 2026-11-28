@@ -1,72 +1,72 @@
 {
-    "version":  "0.3.11",
-    "url":  "https://github.com/nightshift-app/releases/releases/tag/v0.3.11",
-    "publishedAt":  "2026-11-28T17:34:45.000Z",
-    "assets":  [
-                   {
-                       "name":  "latest.yml",
-                       "url":  "https://github.com/nightshift-app/releases/releases/download/v0.3.11/latest.yml",
-                       "size":  348
-                   },
-                   {
-                       "name":  "latest-linux.yml",
-                       "url":  "https://github.com/nightshift-app/releases/releases/download/v0.3.11/latest-linux.yml",
-                       "size":  533
-                   },
-                   {
-                       "name":  "latest-linux-arm64.yml",
-                       "url":  "https://github.com/nightshift-app/releases/releases/download/v0.3.11/latest-linux-arm64.yml",
-                       "size":  531
-                   },
-                   {
-                       "name":  "latest-mac.yml",
-                       "url":  "https://github.com/nightshift-app/releases/releases/download/v0.3.11/latest-mac.yml",
-                       "size":  688
-                   },
-                   {
-                       "name":  "Nightshift-0.3.11-amd64.deb",
-                       "url":  "https://github.com/nightshift-app/releases/releases/download/v0.3.11/Nightshift-0.3.11-amd64.deb",
-                       "size":  211384036
-                   },
-                   {
-                       "name":  "Nightshift-0.3.11-arm64.deb",
-                       "url":  "https://github.com/nightshift-app/releases/releases/download/v0.3.11/Nightshift-0.3.11-arm64.deb",
-                       "size":  199094108
-                   },
-                   {
-                       "name":  "Nightshift-0.3.11-x64.exe",
-                       "url":  "https://github.com/nightshift-app/releases/releases/download/v0.3.11/Nightshift-0.3.11-x64.exe",
-                       "size":  218015106
-                   },
-                   {
-                       "name":  "Nightshift-0.3.11-x64.exe.blockmap",
-                       "url":  "https://github.com/nightshift-app/releases/releases/download/v0.3.11/Nightshift-0.3.11-x64.exe.blockmap",
-                       "size":  227163
-                   },
-                   {
-                       "name":  "Nightshift-arm64.AppImage",
-                       "url":  "https://github.com/nightshift-app/releases/releases/download/v0.3.11/Nightshift-arm64.AppImage",
-                       "size":  250038299
-                   },
-                   {
-                       "name":  "Nightshift-x86_64.AppImage",
-                       "url":  "https://github.com/nightshift-app/releases/releases/download/v0.3.11/Nightshift-x86_64.AppImage",
-                       "size":  258341443
-                   },
-                   {
-                       "name":  "SHA256SUMS",
-                       "url":  "https://github.com/nightshift-app/releases/releases/download/v0.3.11/SHA256SUMS",
-                       "size":  896
-                   },
-                   {
-                       "name":  "Nightshift-0.3.6-arm64.dmg",
-                       "url":  "https://github.com/nightshift-app/releases/releases/download/v0.3.6/Nightshift-0.3.6-arm64.dmg",
-                       "size":  187789834
-                   },
-                   {
-                       "name":  "Nightshift-0.3.6-x64.dmg",
-                       "url":  "https://github.com/nightshift-app/releases/releases/download/v0.3.6/Nightshift-0.3.6-x64.dmg",
-                       "size":  193683504
-                   }
-               ]
+  "version": "0.3.12",
+  "url": "https://github.com/nightshift-app/releases/releases/tag/v0.3.12",
+  "publishedAt": "2026-11-28T22:19:32.000Z",
+  "assets": [
+    {
+      "name": "latest.yml",
+      "url": "https://github.com/nightshift-app/releases/releases/download/v0.3.12/latest.yml",
+      "size": 348
+    },
+    {
+      "name": "latest-linux.yml",
+      "url": "https://github.com/nightshift-app/releases/releases/download/v0.3.12/latest-linux.yml",
+      "size": 533
+    },
+    {
+      "name": "latest-linux-arm64.yml",
+      "url": "https://github.com/nightshift-app/releases/releases/download/v0.3.12/latest-linux-arm64.yml",
+      "size": 531
+    },
+    {
+      "name": "latest-mac.yml",
+      "url": "https://github.com/nightshift-app/releases/releases/download/v0.3.12/latest-mac.yml",
+      "size": 688
+    },
+    {
+      "name": "Nightshift-0.3.12-amd64.deb",
+      "url": "https://github.com/nightshift-app/releases/releases/download/v0.3.12/Nightshift-0.3.12-amd64.deb",
+      "size": 211396676
+    },
+    {
+      "name": "Nightshift-0.3.12-arm64.deb",
+      "url": "https://github.com/nightshift-app/releases/releases/download/v0.3.12/Nightshift-0.3.12-arm64.deb",
+      "size": 199122020
+    },
+    {
+      "name": "Nightshift-0.3.12-x64.exe",
+      "url": "https://github.com/nightshift-app/releases/releases/download/v0.3.12/Nightshift-0.3.12-x64.exe",
+      "size": 218007146
+    },
+    {
+      "name": "Nightshift-0.3.12-x64.exe.blockmap",
+      "url": "https://github.com/nightshift-app/releases/releases/download/v0.3.12/Nightshift-0.3.12-x64.exe.blockmap",
+      "size": 226940
+    },
+    {
+      "name": "Nightshift-arm64.AppImage",
+      "url": "https://github.com/nightshift-app/releases/releases/download/v0.3.12/Nightshift-arm64.AppImage",
+      "size": 250078196
+    },
+    {
+      "name": "Nightshift-x86_64.AppImage",
+      "url": "https://github.com/nightshift-app/releases/releases/download/v0.3.12/Nightshift-x86_64.AppImage",
+      "size": 258320126
+    },
+    {
+      "name": "SHA256SUMS",
+      "url": "https://github.com/nightshift-app/releases/releases/download/v0.3.12/SHA256SUMS",
+      "size": 896
+    },
+    {
+      "name": "Nightshift-0.3.6-arm64.dmg",
+      "url": "https://github.com/nightshift-app/releases/releases/download/v0.3.6/Nightshift-0.3.6-arm64.dmg",
+      "size": 187789834
+    },
+    {
+      "name": "Nightshift-0.3.6-x64.dmg",
+      "url": "https://github.com/nightshift-app/releases/releases/download/v0.3.6/Nightshift-0.3.6-x64.dmg",
+      "size": 193683504
+    }
+  ]
 }
